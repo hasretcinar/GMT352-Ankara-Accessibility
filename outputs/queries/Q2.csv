@@ -1,0 +1,13 @@
+sex,age_group,disability,sample_population,covered_population,coverage_pct
+female,65+,no,3828,1148,29.99
+male,0-17,yes,617,189,30.63
+male,18-64,no,16266,5087,31.27
+male,65+,no,3859,1208,31.3
+female,18-64,no,15774,4948,31.37
+female,0-17,no,5367,1696,31.6
+female,18-64,yes,1618,512,31.64
+female,0-17,yes,623,200,32.1
+male,18-64,yes,1660,535,32.23
+male,0-17,no,5298,1719,32.45
+male,65+,yes,415,141,33.98
+female,65+,yes,404,140,34.65

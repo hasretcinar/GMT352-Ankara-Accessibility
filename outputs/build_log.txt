@@ -1,0 +1,71 @@
+Built outputs/ankara_access.sqlite
+Passed 25 tests.
+Q1: 4 result row(s)
+scenario | cells | sample_population | covered_population | coverage_pct
+BASE_DIRECT | 400 | 55729 | 22276 | 39.97
+BASE_D125 | 400 | 55729 | 17523 | 31.44
+BASE_D150 | 400 | 55729 | 14347 | 25.74
+PILOT_D125 | 400 | 55729 | 24349 | 43.69
+Q2: 12 result row(s)
+sex | age_group | disability | sample_population | covered_population | coverage_pct
+female | 65+ | no | 3828 | 1148 | 29.99
+male | 0-17 | yes | 617 | 189 | 30.63
+male | 18-64 | no | 16266 | 5087 | 31.27
+male | 65+ | no | 3859 | 1208 | 31.3
+female | 18-64 | no | 15774 | 4948 | 31.37
+female | 0-17 | no | 5367 | 1696 | 31.6
+female | 18-64 | yes | 1618 | 512 | 31.64
+female | 0-17 | yes | 623 | 200 | 32.1
+male | 18-64 | yes | 1660 | 535 | 32.23
+male | 0-17 | no | 5298 | 1719 | 32.45
+male | 65+ | yes | 415 | 141 | 33.98
+female | 65+ | yes | 404 | 140 | 34.65
+Q3: 10 result row(s)
+cell_id | lat | lon | sample_population | priority_population | proxy_m
+C02-03 | 39.88825 | 32.7825 | 196 | 50 | 2741.0
+C02-13 | 39.88825 | 32.8725 | 195 | 54 | 4696.0
+C12-03 | 39.94325 | 32.7825 | 194 | 46 | 1283.0
+C16-09 | 39.96525 | 32.8365 | 192 | 48 | 1896.0
+C13-16 | 39.94875 | 32.8995 | 190 | 39 | 1610.0
+C15-10 | 39.95975 | 32.8455 | 189 | 17 | 1453.0
+C03-10 | 39.89375 | 32.8455 | 188 | 46 | 2952.0
+C16-17 | 39.96525 | 32.9085 | 186 | 43 | 4093.0
+C19-09 | 39.98175 | 32.8365 | 184 | 38 | 3252.0
+C16-18 | 39.96525 | 32.9175 | 182 | 40 | 4525.0
+Q4: 10 result row(s)
+entrance_id | station_code | label | assigned_cells | assigned_population | covered_population
+OSM-M25-01 | M25 |  | 20 | 2879 | 138
+OSM-B8-01 | B8 |  | 18 | 2501 | 435
+OSM-B6-02 | B6 |  | 16 | 2199 | 269
+OSM-B5-02 | B5 |  | 13 | 1924 | 475
+OSM-B7-02 | B7 |  | 14 | 1854 | 235
+OSM-M413-01 | M413 | Meşrutiyet çıkışı | 12 | 1747 | 162
+OSM-M31-04 | M31 | ODTÜ (B) | 11 | 1705 | 407
+OSM-M27-01 | M27 | YDA Center (C) | 13 | 1644 | 239
+OSM-M26-01 | M26 | ODTÜ (A) | 11 | 1619 | 280
+OSM-M421-01 | M421 |  | 10 | 1358 | 0
+Q5: 3 result row(s)
+step_free | assigned_entrances | assigned_covered_population | cell_mean_simulated_headway_min
+unknown | 27 | 6142 | 10.5
+yes | 30 | 6045 | 10.1
+no | 27 | 5336 | 11.8
+Q6: 10 result row(s)
+entrance_id | candidate_rank | newly_covered_cells | newly_covered_population
+SIM-002 | 2 | 5 | 787
+SIM-001 | 1 | 5 | 774
+SIM-004 | 4 | 5 | 771
+SIM-007 | 7 | 5 | 762
+SIM-013 | 13 | 5 | 733
+SIM-008 | 8 | 5 | 718
+SIM-009 | 9 | 5 | 700
+SIM-011 | 11 | 4 | 611
+SIM-005 | 5 | 4 | 539
+SIM-003 | 3 | 3 | 431
+Q7: 5 result row(s)
+entity | rows_total | artificial_rows
+grid_cell | 400 | 400
+population_group | 4800 | 4800
+rail_entrance | 423 | 200
+service_audit | 423 | 423
+access_result | 1600 | 1600
+Exported SQLite, CSV query outputs and QGIS-ready GeoJSON.

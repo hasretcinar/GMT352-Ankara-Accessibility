@@ -1,0 +1,403 @@
+{
+  "Q1": [
+    {
+      "scenario": "BASE_DIRECT",
+      "cells": 400,
+      "sample_population": 55729,
+      "covered_population": 22276,
+      "coverage_pct": 39.97
+    },
+    {
+      "scenario": "BASE_D125",
+      "cells": 400,
+      "sample_population": 55729,
+      "covered_population": 17523,
+      "coverage_pct": 31.44
+    },
+    {
+      "scenario": "BASE_D150",
+      "cells": 400,
+      "sample_population": 55729,
+      "covered_population": 14347,
+      "coverage_pct": 25.74
+    },
+    {
+      "scenario": "PILOT_D125",
+      "cells": 400,
+      "sample_population": 55729,
+      "covered_population": 24349,
+      "coverage_pct": 43.69
+    }
+  ],
+  "Q2": [
+    {
+      "sex": "female",
+      "age_group": "65+",
+      "disability": "no",
+      "sample_population": 3828,
+      "covered_population": 1148,
+      "coverage_pct": 29.99
+    },
+    {
+      "sex": "male",
+      "age_group": "0-17",
+      "disability": "yes",
+      "sample_population": 617,
+      "covered_population": 189,
+      "coverage_pct": 30.63
+    },
+    {
+      "sex": "male",
+      "age_group": "18-64",
+      "disability": "no",
+      "sample_population": 16266,
+      "covered_population": 5087,
+      "coverage_pct": 31.27
+    },
+    {
+      "sex": "male",
+      "age_group": "65+",
+      "disability": "no",
+      "sample_population": 3859,
+      "covered_population": 1208,
+      "coverage_pct": 31.3
+    },
+    {
+      "sex": "female",
+      "age_group": "18-64",
+      "disability": "no",
+      "sample_population": 15774,
+      "covered_population": 4948,
+      "coverage_pct": 31.37
+    },
+    {
+      "sex": "female",
+      "age_group": "0-17",
+      "disability": "no",
+      "sample_population": 5367,
+      "covered_population": 1696,
+      "coverage_pct": 31.6
+    },
+    {
+      "sex": "female",
+      "age_group": "18-64",
+      "disability": "yes",
+      "sample_population": 1618,
+      "covered_population": 512,
+      "coverage_pct": 31.64
+    },
+    {
+      "sex": "female",
+      "age_group": "0-17",
+      "disability": "yes",
+      "sample_population": 623,
+      "covered_population": 200,
+      "coverage_pct": 32.1
+    },
+    {
+      "sex": "male",
+      "age_group": "18-64",
+      "disability": "yes",
+      "sample_population": 1660,
+      "covered_population": 535,
+      "coverage_pct": 32.23
+    },
+    {
+      "sex": "male",
+      "age_group": "0-17",
+      "disability": "no",
+      "sample_population": 5298,
+      "covered_population": 1719,
+      "coverage_pct": 32.45
+    },
+    {
+      "sex": "male",
+      "age_group": "65+",
+      "disability": "yes",
+      "sample_population": 415,
+      "covered_population": 141,
+      "coverage_pct": 33.98
+    },
+    {
+      "sex": "female",
+      "age_group": "65+",
+      "disability": "yes",
+      "sample_population": 404,
+      "covered_population": 140,
+      "coverage_pct": 34.65
+    }
+  ],
+  "Q3": [
+    {
+      "cell_id": "C02-03",
+      "lat": 39.88825,
+      "lon": 32.7825,
+      "sample_population": 196,
+      "priority_population": 50,
+      "proxy_m": 2741.0
+    },
+    {
+      "cell_id": "C02-13",
+      "lat": 39.88825,
+      "lon": 32.8725,
+      "sample_population": 195,
+      "priority_population": 54,
+      "proxy_m": 4696.0
+    },
+    {
+      "cell_id": "C12-03",
+      "lat": 39.94325,
+      "lon": 32.7825,
+      "sample_population": 194,
+      "priority_population": 46,
+      "proxy_m": 1283.0
+    },
+    {
+      "cell_id": "C16-09",
+      "lat": 39.96525,
+      "lon": 32.8365,
+      "sample_population": 192,
+      "priority_population": 48,
+      "proxy_m": 1896.0
+    },
+    {
+      "cell_id": "C13-16",
+      "lat": 39.94875,
+      "lon": 32.8995,
+      "sample_population": 190,
+      "priority_population": 39,
+      "proxy_m": 1610.0
+    },
+    {
+      "cell_id": "C15-10",
+      "lat": 39.95975,
+      "lon": 32.8455,
+      "sample_population": 189,
+      "priority_population": 17,
+      "proxy_m": 1453.0
+    },
+    {
+      "cell_id": "C03-10",
+      "lat": 39.89375,
+      "lon": 32.8455,
+      "sample_population": 188,
+      "priority_population": 46,
+      "proxy_m": 2952.0
+    },
+    {
+      "cell_id": "C16-17",
+      "lat": 39.96525,
+      "lon": 32.9085,
+      "sample_population": 186,
+      "priority_population": 43,
+      "proxy_m": 4093.0
+    },
+    {
+      "cell_id": "C19-09",
+      "lat": 39.98175,
+      "lon": 32.8365,
+      "sample_population": 184,
+      "priority_population": 38,
+      "proxy_m": 3252.0
+    },
+    {
+      "cell_id": "C16-18",
+      "lat": 39.96525,
+      "lon": 32.9175,
+      "sample_population": 182,
+      "priority_population": 40,
+      "proxy_m": 4525.0
+    }
+  ],
+  "Q4": [
+    {
+      "entrance_id": "OSM-M25-01",
+      "station_code": "M25",
+      "label": "",
+      "assigned_cells": 20,
+      "assigned_population": 2879,
+      "covered_population": 138
+    },
+    {
+      "entrance_id": "OSM-B8-01",
+      "station_code": "B8",
+      "label": "",
+      "assigned_cells": 18,
+      "assigned_population": 2501,
+      "covered_population": 435
+    },
+    {
+      "entrance_id": "OSM-B6-02",
+      "station_code": "B6",
+      "label": "",
+      "assigned_cells": 16,
+      "assigned_population": 2199,
+      "covered_population": 269
+    },
+    {
+      "entrance_id": "OSM-B5-02",
+      "station_code": "B5",
+      "label": "",
+      "assigned_cells": 13,
+      "assigned_population": 1924,
+      "covered_population": 475
+    },
+    {
+      "entrance_id": "OSM-B7-02",
+      "station_code": "B7",
+      "label": "",
+      "assigned_cells": 14,
+      "assigned_population": 1854,
+      "covered_population": 235
+    },
+    {
+      "entrance_id": "OSM-M413-01",
+      "station_code": "M413",
+      "label": "Meşrutiyet çıkışı",
+      "assigned_cells": 12,
+      "assigned_population": 1747,
+      "covered_population": 162
+    },
+    {
+      "entrance_id": "OSM-M31-04",
+      "station_code": "M31",
+      "label": "ODTÜ (B)",
+      "assigned_cells": 11,
+      "assigned_population": 1705,
+      "covered_population": 407
+    },
+    {
+      "entrance_id": "OSM-M27-01",
+      "station_code": "M27",
+      "label": "YDA Center (C)",
+      "assigned_cells": 13,
+      "assigned_population": 1644,
+      "covered_population": 239
+    },
+    {
+      "entrance_id": "OSM-M26-01",
+      "station_code": "M26",
+      "label": "ODTÜ (A)",
+      "assigned_cells": 11,
+      "assigned_population": 1619,
+      "covered_population": 280
+    },
+    {
+      "entrance_id": "OSM-M421-01",
+      "station_code": "M421",
+      "label": "",
+      "assigned_cells": 10,
+      "assigned_population": 1358,
+      "covered_population": 0
+    }
+  ],
+  "Q5": [
+    {
+      "step_free": "unknown",
+      "assigned_entrances": 27,
+      "assigned_covered_population": 6142,
+      "cell_mean_simulated_headway_min": 10.5
+    },
+    {
+      "step_free": "yes",
+      "assigned_entrances": 30,
+      "assigned_covered_population": 6045,
+      "cell_mean_simulated_headway_min": 10.1
+    },
+    {
+      "step_free": "no",
+      "assigned_entrances": 27,
+      "assigned_covered_population": 5336,
+      "cell_mean_simulated_headway_min": 11.8
+    }
+  ],
+  "Q6": [
+    {
+      "entrance_id": "SIM-002",
+      "candidate_rank": 2,
+      "newly_covered_cells": 5,
+      "newly_covered_population": 787
+    },
+    {
+      "entrance_id": "SIM-001",
+      "candidate_rank": 1,
+      "newly_covered_cells": 5,
+      "newly_covered_population": 774
+    },
+    {
+      "entrance_id": "SIM-004",
+      "candidate_rank": 4,
+      "newly_covered_cells": 5,
+      "newly_covered_population": 771
+    },
+    {
+      "entrance_id": "SIM-007",
+      "candidate_rank": 7,
+      "newly_covered_cells": 5,
+      "newly_covered_population": 762
+    },
+    {
+      "entrance_id": "SIM-013",
+      "candidate_rank": 13,
+      "newly_covered_cells": 5,
+      "newly_covered_population": 733
+    },
+    {
+      "entrance_id": "SIM-008",
+      "candidate_rank": 8,
+      "newly_covered_cells": 5,
+      "newly_covered_population": 718
+    },
+    {
+      "entrance_id": "SIM-009",
+      "candidate_rank": 9,
+      "newly_covered_cells": 5,
+      "newly_covered_population": 700
+    },
+    {
+      "entrance_id": "SIM-011",
+      "candidate_rank": 11,
+      "newly_covered_cells": 4,
+      "newly_covered_population": 611
+    },
+    {
+      "entrance_id": "SIM-005",
+      "candidate_rank": 5,
+      "newly_covered_cells": 4,
+      "newly_covered_population": 539
+    },
+    {
+      "entrance_id": "SIM-003",
+      "candidate_rank": 3,
+      "newly_covered_cells": 3,
+      "newly_covered_population": 431
+    }
+  ],
+  "Q7": [
+    {
+      "entity": "grid_cell",
+      "rows_total": 400,
+      "artificial_rows": 400
+    },
+    {
+      "entity": "population_group",
+      "rows_total": 4800,
+      "artificial_rows": 4800
+    },
+    {
+      "entity": "rail_entrance",
+      "rows_total": 423,
+      "artificial_rows": 200
+    },
+    {
+      "entity": "service_audit",
+      "rows_total": 423,
+      "artificial_rows": 423
+    },
+    {
+      "entity": "access_result",
+      "rows_total": 1600,
+      "artificial_rows": 1600
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+scenario,cells,sample_population,covered_population,coverage_pct
+BASE_DIRECT,400,55729,22276,39.97
+BASE_D125,400,55729,17523,31.44
+BASE_D150,400,55729,14347,25.74
+PILOT_D125,400,55729,24349,43.69

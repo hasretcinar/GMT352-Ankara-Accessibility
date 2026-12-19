@@ -1,0 +1,11 @@
+entrance_id,station_code,label,assigned_cells,assigned_population,covered_population
+OSM-M25-01,M25,,20,2879,138
+OSM-B8-01,B8,,18,2501,435
+OSM-B6-02,B6,,16,2199,269
+OSM-B5-02,B5,,13,1924,475
+OSM-B7-02,B7,,14,1854,235
+OSM-M413-01,M413,Meşrutiyet çıkışı,12,1747,162
+OSM-M31-04,M31,ODTÜ (B),11,1705,407
+OSM-M27-01,M27,YDA Center (C),13,1644,239
+OSM-M26-01,M26,ODTÜ (A),11,1619,280
+OSM-M421-01,M421,,10,1358,0

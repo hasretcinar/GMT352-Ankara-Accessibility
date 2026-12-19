@@ -1,0 +1,20 @@
+digraph state {
+ graph [rankdir=TB,bgcolor="white",pad=.12,nodesep=.35,ranksep=.32,fontname="DejaVu Sans"];
+ node [shape=rect,style="rounded,filled",fillcolor="#EDF5F7",color="#315F77",fontname="DejaVu Sans",fontsize=11,margin=".17,.12"];
+ edge [color="#475569",fontname="DejaVu Sans",fontsize=10,arrowsize=.8];
+ start [shape=circle,label="",width=.16,height=.16,fixedsize=true,fillcolor="#315F77"];
+ input [label="Inputs loaded"];
+ validated [label="Validated"];
+ rejected [label="Rejected\n(log errors)",fillcolor="#FFF2E2",color="#B45A39"];
+ computed [label="Distances computed"];
+ covered [label="Covered\n(proxy ≤ 1,000 m)",fillcolor="#DFF1E9",color="#136F63"];
+ gap [label="Gap\n(proxy > 1,000 m)",fillcolor="#FDE8E3",color="#B45A39"];
+ reported [label="Result exported"];
+ end [shape=doublecircle,label="",width=.22,height=.22,fixedsize=true,fillcolor="#315F77"];
+ start->input; input->validated [label=" [valid] "]; input->rejected [label=" [invalid] "];
+ rejected->input [label=" correct / reload ",constraint=false];
+ validated->computed [label=" run nearest search "];
+ computed->covered [label=" [d × k ≤ T] "]; computed->gap [label=" [d × k > T] "];
+ covered->reported [label=" save "]; gap->reported [label=" save "]; reported->end;
+ {rank=same;covered;gap}
+}

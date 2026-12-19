@@ -1,0 +1,28 @@
+PASS | Input has 223 distinct OSM coordinate pairs
+PASS | Haversine zero distance
+PASS | Haversine one degree of equatorial arc
+PASS | Haversine symmetry
+PASS | SQLite integrity check
+PASS | No foreign-key violations
+PASS | grid_cell: exactly 400 rows
+PASS | population_group: exactly 4800 rows
+PASS | rail_entrance: exactly 423 rows
+PASS | service_audit: exactly 423 rows
+PASS | access_result: exactly 1600 rows
+PASS | Exactly 200 artificial entrances
+PASS | Exactly 10 selected candidate points
+PASS | Four scenarios per cell
+PASS | 12 disjoint cohorts per cell
+PASS | Baselines contain only real entrances
+PASS | Pilot contains only real + selected candidates
+PASS | Covered flags match 1,000 m threshold
+PASS | Coverage monotonically decreases with a larger detour factor
+PASS | Pilot cannot reduce coverage
+PASS | All 1,600 nearest distances independently recomputed from stored coordinates
+PASS | Selected pilot candidate separation is at least 1,000 m
+PASS | Negative population rejected by CHECK constraint
+PASS | Baseline trigger rejects artificial entrance on update
+PASS | Pilot trigger rejects unselected candidate on update
+SHA256 | data/osm_rail_entrances.csv | ae04e24000538428ceacd1cefcb32f45e5bfbe9c36192dcf406ebc0e1560bd2a
+SQLite version | 3.55.0
+Input source | OSM archived railway entrances; synthetic cohorts and audits

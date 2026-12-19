@@ -1,0 +1,16 @@
+digraph ER {
+  graph [rankdir=LR, bgcolor="white", pad=.12, nodesep=.46, ranksep=.65, splines=polyline, fontname="DejaVu Sans"];
+  node [shape=plain,fontname="DejaVu Sans",fontsize=11];
+  edge [fontname="DejaVu Sans",fontsize=10,color="#475569",dir=none,penwidth=1.4,labelfontcolor="#334155",labeldistance=1.5];
+  cell [label=<<TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="6" COLOR="#315F77"><TR><TD BGCOLOR="#315F77"><FONT COLOR="white"><B>GRID_CELL</B></FONT></TD></TR><TR><TD ALIGN="LEFT">PK cell_id<BR ALIGN="LEFT"/>row_no, col_no<BR ALIGN="LEFT"/>south, west, north, east<BR ALIGN="LEFT"/>latitude, longitude<BR ALIGN="LEFT"/>source</TD></TR></TABLE>>];
+  population [label=<<TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="6" COLOR="#315F77"><TR><TD BGCOLOR="#315F77"><FONT COLOR="white"><B>POPULATION_GROUP</B></FONT></TD></TR><TR><TD ALIGN="LEFT">PK group_id<BR ALIGN="LEFT"/>FK cell_id<BR ALIGN="LEFT"/>sex, age_group, disability<BR ALIGN="LEFT"/>population, source</TD></TR></TABLE>>];
+  entrance [label=<<TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="6" COLOR="#315F77"><TR><TD BGCOLOR="#315F77"><FONT COLOR="white"><B>RAIL_ENTRANCE</B></FONT></TD></TR><TR><TD ALIGN="LEFT">PK entrance_id<BR ALIGN="LEFT"/>station_code, label<BR ALIGN="LEFT"/>latitude, longitude<BR ALIGN="LEFT"/>source, pilot_selected<BR ALIGN="LEFT"/>candidate_rank</TD></TR></TABLE>>];
+  audit [label=<<TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="6" COLOR="#315F77"><TR><TD BGCOLOR="#315F77"><FONT COLOR="white"><B>SERVICE_AUDIT</B></FONT></TD></TR><TR><TD ALIGN="LEFT">PK audit_id<BR ALIGN="LEFT"/>FK entrance_id<BR ALIGN="LEFT"/>audit_date, headway_min<BR ALIGN="LEFT"/>operating_hours<BR ALIGN="LEFT"/>step_free, source</TD></TR></TABLE>>];
+  result [label=<<TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="6" COLOR="#136F63"><TR><TD BGCOLOR="#136F63"><FONT COLOR="white"><B>ACCESS_RESULT</B></FONT></TD></TR><TR><TD ALIGN="LEFT">PK/FK cell_id<BR ALIGN="LEFT"/>PK scenario<BR ALIGN="LEFT"/>FK entrance_id<BR ALIGN="LEFT"/>distance_m, detour_factor<BR ALIGN="LEFT"/>proxy_distance_m, threshold_m<BR ALIGN="LEFT"/>covered, source</TD></TR></TABLE>>];
+  {rank=same;cell;entrance}
+  {rank=same;population;result;audit}
+  cell -> population [taillabel="1",headlabel="0..*",label=" contains "];
+  cell -> result [taillabel="1",headlabel="0..*",label=" evaluated in "];
+  entrance -> result [taillabel="1",headlabel="0..*",label=" nearest for "];
+  entrance -> audit [taillabel="1",headlabel="0..*",label=" has "];
+}
