@@ -1,0 +1,212 @@
+{
+  "Q1": [
+    {
+      "occupied_cells": 28042,
+      "worldpop_total": 961842.27,
+      "calibrated_total": 947330.0,
+      "estimated_covered": 649534.35,
+      "covered_pct": 68.56
+    }
+  ],
+  "Q2": [
+    {
+      "category": "both",
+      "cells": 2612,
+      "estimated_population": 215129.23
+    },
+    {
+      "category": "high_only",
+      "cells": 2598,
+      "estimated_population": 151466.2
+    },
+    {
+      "category": "low_only",
+      "cells": 6110,
+      "estimated_population": 282938.92
+    },
+    {
+      "category": "neither",
+      "cells": 16722,
+      "estimated_population": 297795.65
+    }
+  ],
+  "Q3": [
+    {
+      "capacity": "low",
+      "within_500_m": 498068.15,
+      "within_1000_m": 774127.05,
+      "within_1500_m": 873684.82
+    },
+    {
+      "capacity": "high",
+      "within_500_m": 127404.17,
+      "within_1000_m": 366595.43,
+      "within_1500_m": 529368.53
+    }
+  ],
+  "Q4": [
+    {
+      "cell_id": "P2635-8651",
+      "latitude": 39.90875,
+      "longitude": 32.875416,
+      "estimated_population": 149.36,
+      "low_m": 535.4,
+      "high_m": 1821.0,
+      "status": "routed"
+    },
+    {
+      "cell_id": "P2617-8662",
+      "latitude": 39.92375,
+      "longitude": 32.884582,
+      "estimated_population": 146.28,
+      "low_m": 1028.5,
+      "high_m": 1034.0,
+      "status": "routed"
+    },
+    {
+      "cell_id": "P2635-8652",
+      "latitude": 39.90875,
+      "longitude": 32.876249,
+      "estimated_population": 146.12,
+      "low_m": 599.1,
+      "high_m": 1884.6,
+      "status": "routed"
+    },
+    {
+      "cell_id": "P2622-8648",
+      "latitude": 39.919584,
+      "longitude": 32.872916,
+      "estimated_population": 144.12,
+      "low_m": 1180.1,
+      "high_m": 1188.5,
+      "status": "routed"
+    },
+    {
+      "cell_id": "P2636-8652",
+      "latitude": 39.907917,
+      "longitude": 32.876249,
+      "estimated_population": 143.89,
+      "low_m": 602.6,
+      "high_m": 1888.1,
+      "status": "routed"
+    },
+    {
+      "cell_id": "P2621-8645",
+      "latitude": 39.920417,
+      "longitude": 32.870416,
+      "estimated_population": 143.88,
+      "low_m": 816.7,
+      "high_m": 1023.7,
+      "status": "routed"
+    },
+    {
+      "cell_id": "P2623-8646",
+      "latitude": 39.91875,
+      "longitude": 32.871249,
+      "estimated_population": 143.3,
+      "low_m": 870.8,
+      "high_m": 1079.6,
+      "status": "routed"
+    },
+    {
+      "cell_id": "P2621-8646",
+      "latitude": 39.920417,
+      "longitude": 32.871249,
+      "estimated_population": 142.96,
+      "low_m": 998.8,
+      "high_m": 1015.3,
+      "status": "routed"
+    },
+    {
+      "cell_id": "P2622-8645",
+      "latitude": 39.919584,
+      "longitude": 32.870416,
+      "estimated_population": 142.92,
+      "low_m": 812.2,
+      "high_m": 1019.3,
+      "status": "routed"
+    },
+    {
+      "cell_id": "P2615-8658",
+      "latitude": 39.925417,
+      "longitude": 32.881249,
+      "estimated_population": 142.88,
+      "low_m": 879.2,
+      "high_m": 1001.0,
+      "status": "routed"
+    }
+  ],
+  "Q5": [
+    {
+      "mode": "bus",
+      "capacity": "low",
+      "mapped_stop_count": 1111,
+      "snapped_count": 1111,
+      "unsnapped": 0,
+      "mean_connector_m": 7.3
+    },
+    {
+      "mode": "rail",
+      "capacity": "high",
+      "mapped_stop_count": 197,
+      "snapped_count": 197,
+      "unsnapped": 0,
+      "mean_connector_m": 3.8
+    },
+    {
+      "mode": "tram",
+      "capacity": "low",
+      "mapped_stop_count": 11,
+      "snapped_count": 11,
+      "unsnapped": 0,
+      "mean_connector_m": 13.3
+    }
+  ],
+  "Q6": [
+    {
+      "status": "routed",
+      "cells": 26155,
+      "estimated_population": 939161.23,
+      "mean_cell_connector_m": 35.8
+    },
+    {
+      "status": "unreachable",
+      "cells": 406,
+      "estimated_population": 6337.28,
+      "mean_cell_connector_m": 66.7
+    },
+    {
+      "status": "unsnapped",
+      "cells": 1481,
+      "estimated_population": 1831.49,
+      "mean_cell_connector_m": null
+    }
+  ],
+  "Q7": [
+    {
+      "entity": "network_node",
+      "rows_total": 271613,
+      "artificial_rows": 0
+    },
+    {
+      "entity": "network_edge",
+      "rows_total": 298843,
+      "artificial_rows": 0
+    },
+    {
+      "entity": "transit_stop",
+      "rows_total": 1319,
+      "artificial_rows": 0
+    },
+    {
+      "entity": "population_cell",
+      "rows_total": 28042,
+      "artificial_rows": 0
+    },
+    {
+      "entity": "access_result",
+      "rows_total": 28042,
+      "artificial_rows": 0
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "raster_file": "tur_pop_2024_CN_100m_R2025A_v1.tif",
+  "sha256": "ac7ad2b14141f934295eb7b6224c53cae21c4404864b072f00661dd4e55197bc",
+  "raster_size": [
+    22983,
+    7552
+  ],
+  "pixel_width_deg": 0.00083333333,
+  "pixel_height_deg": 0.00083333333,
+  "population_window": [
+    8352,
+    2601,
+    622,
+    334
+  ],
+  "masked_pixel_count": 68779,
+  "positive_cell_count": 28042,
+  "raw_worldpop_population": 961842.26895259,
+  "adnks_total": 947330.0,
+  "calibration_factor": 0.9849120074870558,
+  "calibrated_population": 947330.0,
+  "network_nodes": 271613,
+  "network_edges": 298843,
+  "raw_stops": 1377,
+  "retained_stops": 1319,
+  "threshold_low_m": 500.0,
+  "threshold_high_m": 1000.0,
+  "stop_snap_m": 150.0,
+  "cell_snap_m": 200.0,
+  "network_crs": "EPSG:32636",
+  "test_checks": 14,
+  "network_bounds_wsen": [
+    32.5865211,
+    39.6294957,
+    33.18353,
+    39.9667988
+  ],
+  "cropped_geotransform": [
+    32.62583248283,
+    0.00083333333,
+    0,
+    39.93750017625,
+    0,
+    -0.00083333333
+  ],
+  "class_codes": {
+    "0": "neither",
+    "1": "low_only",
+    "2": "high_only",
+    "3": "both",
+    "255": "nodata/zero populated cell"
+  }
+}

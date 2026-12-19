@@ -1,0 +1,96 @@
+{
+  "Q1": [
+    {
+      "occupied_cells": 400,
+      "worldpop_total": 60995.0,
+      "calibrated_total": 60995.0,
+      "estimated_covered": 60995.0,
+      "covered_pct": 100.0
+    }
+  ],
+  "Q2": [
+    {
+      "category": "both",
+      "cells": 220,
+      "estimated_population": 33735.0
+    },
+    {
+      "category": "high_only",
+      "cells": 130,
+      "estimated_population": 20575.0
+    },
+    {
+      "category": "low_only",
+      "cells": 50,
+      "estimated_population": 6685.0
+    }
+  ],
+  "Q3": [
+    {
+      "capacity": "low",
+      "within_500_m": 40420.0,
+      "within_1000_m": 52513.0,
+      "within_1500_m": 60995.0
+    },
+    {
+      "capacity": "high",
+      "within_500_m": 42604.0,
+      "within_1000_m": 54310.0,
+      "within_1500_m": 60995.0
+    }
+  ],
+  "Q4": [],
+  "Q5": [
+    {
+      "mode": "bus",
+      "capacity": "low",
+      "mapped_stop_count": 100,
+      "snapped_count": 100,
+      "unsnapped": 0,
+      "mean_connector_m": 0.0
+    },
+    {
+      "mode": "rail",
+      "capacity": "high",
+      "mapped_stop_count": 100,
+      "snapped_count": 100,
+      "unsnapped": 0,
+      "mean_connector_m": 0.0
+    }
+  ],
+  "Q6": [
+    {
+      "status": "routed",
+      "cells": 400,
+      "estimated_population": 60995.0,
+      "mean_cell_connector_m": 0.0
+    }
+  ],
+  "Q7": [
+    {
+      "entity": "network_node",
+      "rows_total": 400,
+      "artificial_rows": 400
+    },
+    {
+      "entity": "network_edge",
+      "rows_total": 760,
+      "artificial_rows": 760
+    },
+    {
+      "entity": "transit_stop",
+      "rows_total": 200,
+      "artificial_rows": 200
+    },
+    {
+      "entity": "population_cell",
+      "rows_total": 400,
+      "artificial_rows": 400
+    },
+    {
+      "entity": "access_result",
+      "rows_total": 400,
+      "artificial_rows": 400
+    }
+  ]
+}

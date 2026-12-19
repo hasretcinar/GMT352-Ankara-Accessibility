@@ -1,0 +1,19 @@
+digraph state {
+ graph [rankdir=TB,bgcolor=white,pad=.12,nodesep=.3,ranksep=.32,fontname="DejaVu Sans"];
+ node [shape=rect,style="rounded,filled",fillcolor="#EDF5F7",color="#315F77",fontname="DejaVu Sans",fontsize=10.5,margin=".17,.10"];
+ edge [color="#475569",fontname="DejaVu Sans",fontsize=9.5,arrowsize=.75];
+ start [shape=circle,label="",width=.16,height=.16,fixedsize=true,fillcolor="#315F77"];
+ input [label="Population centroid loaded"];
+ snap [label="Snap to permitted edge"];
+ failed [label="Unsnapped\n(no edge within 200 m)",fillcolor="#FFF2E2",color="#B45A39"];
+ route [label="Shortest path: low and high"];
+ unreachable [label="Unreachable\n(no routed stop)",fillcolor="#FFF2E2",color="#B45A39"];
+ covered [label="Covered\n(low ≤ 500 m OR high ≤ 1,000 m)",fillcolor="#DFF1E9",color="#136F63"];
+ gap [label="Outside access thresholds",fillcolor="#FDE8E3",color="#B45A39"];
+ saved [label="Store distance, status and class"];
+ end [shape=doublecircle,label="",width=.22,height=.22,fixedsize=true,fillcolor="#315F77"];
+ start->input; input->snap; snap->failed [label=" [no snap] "]; snap->route [label=" [snap] "];
+ route->unreachable [label=" [neither path] "];route->covered [label=" [any threshold met] "];route->gap [label=" [path but not covered] "];
+ failed->saved;unreachable->saved;covered->saved;gap->saved;saved->end;
+ {rank=same;unreachable;covered;gap}
+}

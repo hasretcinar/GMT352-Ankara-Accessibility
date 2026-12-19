@@ -1,0 +1,2 @@
+Transit inventory after exact-coordinate dedup and rail fallback filtering: 1319 rail station centroids excluded: 58
+Reconstructed 10 routes, validated geometry vs Dijkstra

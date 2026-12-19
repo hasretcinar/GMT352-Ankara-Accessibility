@@ -1,0 +1,4 @@
+mode,capacity,mapped_stop_count,snapped_count,unsnapped,mean_connector_m
+bus,low,1111,1111,0,7.3
+rail,high,197,197,0,3.8
+tram,low,11,11,0,13.3

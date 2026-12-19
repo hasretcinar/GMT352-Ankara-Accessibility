@@ -1,0 +1,16 @@
+digraph ER {
+ graph [rankdir=TB,bgcolor=white,pad=.12,nodesep=.47,ranksep=.62,splines=polyline,fontname="DejaVu Sans"];
+ node [shape=plain,fontname="DejaVu Sans",fontsize=11];
+ edge [dir=none,fontname="DejaVu Sans",fontsize=9.5,color="#475569",penwidth=1.3,labeldistance=1.6];
+ n [label=<<TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="5" COLOR="#315F77"><TR><TD BGCOLOR="#315F77"><FONT COLOR="white"><B>NETWORK_NODE</B></FONT></TD></TR><TR><TD ALIGN="LEFT">PK node_id (OSM ID)<BR ALIGN="LEFT"/>longitude, latitude<BR ALIGN="LEFT"/>x_m, y_m, source</TD></TR></TABLE>>];
+ e [label=<<TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="5" COLOR="#315F77"><TR><TD BGCOLOR="#315F77"><FONT COLOR="white"><B>NETWORK_EDGE</B></FONT></TD></TR><TR><TD ALIGN="LEFT">PK edge_id<BR ALIGN="LEFT"/>FK from_node, to_node<BR ALIGN="LEFT"/>osm_way_id, highway<BR ALIGN="LEFT"/>length_m, source</TD></TR></TABLE>>];
+ s [label=<<TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="5" COLOR="#315F77"><TR><TD BGCOLOR="#315F77"><FONT COLOR="white"><B>TRANSIT_STOP</B></FONT></TD></TR><TR><TD ALIGN="LEFT">PK stop_id<BR ALIGN="LEFT"/>mode, capacity, label<BR ALIGN="LEFT"/>origin_type, lon/lat<BR ALIGN="LEFT"/>FK snap_edge_id<BR ALIGN="LEFT"/>offset_m, connector_m<BR ALIGN="LEFT"/>source</TD></TR></TABLE>>];
+ p [label=<<TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="5" COLOR="#315F77"><TR><TD BGCOLOR="#315F77"><FONT COLOR="white"><B>POPULATION_CELL</B></FONT></TD></TR><TR><TD ALIGN="LEFT">PK cell_id<BR ALIGN="LEFT"/>raster_row, raster_col<BR ALIGN="LEFT"/>lon/lat, input_population<BR ALIGN="LEFT"/>calibrated_population<BR ALIGN="LEFT"/>FK snap_edge_id<BR ALIGN="LEFT"/>offset_m, connector_m, source</TD></TR></TABLE>>];
+ a [label=<<TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="5" COLOR="#136F63"><TR><TD BGCOLOR="#136F63"><FONT COLOR="white"><B>ACCESS_RESULT</B></FONT></TD></TR><TR><TD ALIGN="LEFT">PK/FK cell_id<BR ALIGN="LEFT"/>FK low_stop_id, high_stop_id<BR ALIGN="LEFT"/>low_distance_m, high_distance_m<BR ALIGN="LEFT"/>low_covered, high_covered<BR ALIGN="LEFT"/>any_covered, status, source</TD></TR></TABLE>>];
+ n->e [taillabel="1",headlabel="0..*",label=" endpoint (twice) "];
+ e->s [taillabel="0..1",headlabel="0..*",label=" snap "];
+ e->p [taillabel="0..1",headlabel="0..*",label=" snap "];
+ s->a [taillabel="0..1",headlabel="0..*",label=" nearest (low/high) "];
+ p->a [taillabel="1",headlabel="0..1",label=" classified "];
+ {rank=same;s;p}
+}

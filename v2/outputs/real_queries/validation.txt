@@ -1,0 +1,15 @@
+PASS | Database integrity
+PASS | No foreign key violations
+PASS | One result per population cell
+PASS | All walking edge lengths positive
+PASS | Population weights non-negative
+PASS | Mode class flags equal thresholds
+PASS | Null distance corresponds to null stop
+PASS | Nearest low and high stop capacity consistent
+PASS | Snap offsets lie on assigned road edges
+PASS | Stop snapping limited to 150 m
+PASS | Cell snapping limited to 200 m
+PASS | Population calibration matches official district total
+PASS | Production contains no synthetic rows
+PASS | Network distance not below straight-line endpoint distance (1 m tolerance)
+PASS | 10 reconstructed route polyline lengths equal SQL shortest-path distance (0.03 m tolerance)

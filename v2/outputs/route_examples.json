@@ -1,0 +1,122 @@
+[
+  {
+    "cell_id": "P2635-8651",
+    "capacity": "low",
+    "stop_id": "n308786111",
+    "stop_mode": "bus",
+    "distance_m": 535.4463381620373,
+    "geometry_length_m": 535.4463381621814,
+    "cell_connector_m": 14.0160862569846,
+    "stop_connector_m": 0.0,
+    "estimated_population": 149.36280163786023,
+    "threshold_m": 500
+  },
+  {
+    "cell_id": "P2635-8651",
+    "capacity": "high",
+    "stop_id": "n9834000947",
+    "stop_mode": "rail",
+    "distance_m": 1820.977621102438,
+    "geometry_length_m": 1820.9776211026299,
+    "cell_connector_m": 14.0160862569846,
+    "stop_connector_m": 7.396462946904171,
+    "estimated_population": 149.36280163786023,
+    "threshold_m": 1000
+  },
+  {
+    "cell_id": "P2617-8662",
+    "capacity": "low",
+    "stop_id": "n10748532727",
+    "stop_mode": "bus",
+    "distance_m": 1028.4761555645275,
+    "geometry_length_m": 1028.4761555649156,
+    "cell_connector_m": 15.525429940034948,
+    "stop_connector_m": 9.621932117039208,
+    "estimated_population": 146.28400481489544,
+    "threshold_m": 500
+  },
+  {
+    "cell_id": "P2617-8662",
+    "capacity": "high",
+    "stop_id": "n9828505028",
+    "stop_mode": "rail",
+    "distance_m": 1033.992856219887,
+    "geometry_length_m": 1033.9928562199154,
+    "cell_connector_m": 15.525429940034948,
+    "stop_connector_m": 1.5303927771246266,
+    "estimated_population": 146.28400481489544,
+    "threshold_m": 1000
+  },
+  {
+    "cell_id": "P2635-8652",
+    "capacity": "low",
+    "stop_id": "n308786111",
+    "stop_mode": "bus",
+    "distance_m": 599.0635917384157,
+    "geometry_length_m": 599.0635917385642,
+    "cell_connector_m": 28.335125959152535,
+    "stop_connector_m": 0.0,
+    "estimated_population": 146.1151288348519,
+    "threshold_m": 500
+  },
+  {
+    "cell_id": "P2635-8652",
+    "capacity": "high",
+    "stop_id": "n9834000947",
+    "stop_mode": "rail",
+    "distance_m": 1884.5948746788167,
+    "geometry_length_m": 1884.5948746790127,
+    "cell_connector_m": 28.335125959152535,
+    "stop_connector_m": 7.396462946904171,
+    "estimated_population": 146.1151288348519,
+    "threshold_m": 1000
+  },
+  {
+    "cell_id": "P2631-8645",
+    "capacity": "low",
+    "stop_id": "n6170853949",
+    "stop_mode": "bus",
+    "distance_m": 94.91712979192182,
+    "geometry_length_m": 94.91712979194207,
+    "cell_connector_m": 0.722422993583977,
+    "stop_connector_m": 7.6246024710197196,
+    "estimated_population": 155.27864579415913,
+    "threshold_m": 500
+  },
+  {
+    "cell_id": "P2631-8645",
+    "capacity": "high",
+    "stop_id": "n9834000947",
+    "stop_mode": "rail",
+    "distance_m": 1363.2687393347924,
+    "geometry_length_m": 1363.2687393346641,
+    "cell_connector_m": 0.722422993583977,
+    "stop_connector_m": 7.396462946904171,
+    "estimated_population": 155.27864579415913,
+    "threshold_m": 1000
+  },
+  {
+    "cell_id": "P2632-8646",
+    "capacity": "low",
+    "stop_id": "n6170853949",
+    "stop_mode": "bus",
+    "distance_m": 244.74750990666934,
+    "geometry_length_m": 244.74750990650227,
+    "cell_connector_m": 38.48754875972316,
+    "stop_connector_m": 7.6246024710197196,
+    "estimated_population": 155.0591536086527,
+    "threshold_m": 500
+  },
+  {
+    "cell_id": "P2632-8646",
+    "capacity": "high",
+    "stop_id": "n9834000947",
+    "stop_mode": "rail",
+    "distance_m": 1513.09911944954,
+    "geometry_length_m": 1513.0991194492244,
+    "cell_connector_m": 38.48754875972316,
+    "stop_connector_m": 7.396462946904171,
+    "estimated_population": 155.0591536086527,
+    "threshold_m": 1000
+  }
+]
